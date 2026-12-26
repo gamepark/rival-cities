@@ -1,0 +1,5 @@
+{
+  "identities.1": { "src": "/options/identity-altona.webp", "width": 960, "height": 540 },
+  "identities.2": { "src": "/options/identity-hamburg.webp", "width": 960, "height": 540 },
+  "option.firstPlay": { "src": "/options/first-play.webp", "width": 1280, "height": 720 }
+}
